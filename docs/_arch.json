@@ -1,0 +1,17 @@
+{
+  "project": "protocol-night-sync",
+  "title": "PROTOCOL: NIGHT_SYNC (Контур 0.1)",
+  "version": "1.0.0",
+  "style": "Red Zen (Balabanov x Ted Chiang)",
+  "owner": "guschpapa",
+  "deepwiki": "https://deepwiki.com/guschpapa/protocol-night-sync",
+  "entrypoint": "README.md",
+  "graph": "architecture/topology.mmd",
+  "modules": [
+    { "id": "architecture", "path": "architecture/", "description": "World bible, characters, Mermaid topology" },
+    { "id": "ep01_leak", "path": "episodes/ep01_leak/", "description": "Posts 01-04: Ночная синхронизация (Uncut)" },
+    { "id": "ep02_colonel", "path": "episodes/ep02_colonel/", "description": "Posts 05-08: Появление Полковника Деларджа" },
+    { "id": "ep03_red_zen", "path": "episodes/ep03_red_zen/", "description": "Posts 09-12: Балабанов x Тед Чан" },
+    { "id": "visuals", "path": "visuals/", "description": "Flux/Midjourney prompts and generated frames" }
+  ]
+}
